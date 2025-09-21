@@ -1,0 +1,19 @@
+    <section id="projeler" class="projects-section">
+        <h2 class="section-title">Projelerim</h2>
+        <div class="project-card">
+            <h3>Demir Kubbe</h3>
+            <p>Türkiye için geliştirdiğim bu proje,TeknoFast e girmeye çalışmıştır.</p>
+        </div>
+        <div class="project-card">
+            <h3>JARVIS</h3>
+            <p>Bu Proje,Sesli Yapay Zekanın Cevapları ile Sesli Bir Şekilde Cevap Verebiliyor.</p>
+        </div>
+         <div class="project-card">
+            <h3>Neon Word Racer</h3>
+            <p>Okulum için geliştirdiğim kelime oyunu.</p>
+        </div>
+         <div class="project-card">
+            <h3>Siber Güvenlik SMS Bombası</h3>
+            <p>Siber güvenlik alanında yaptığım ilk projemdir.SMS Bombasıdır.</p>
+        </div>
+        </section>
